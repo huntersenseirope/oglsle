@@ -1,0 +1,335 @@
+{
+  "post_private/user-balance": {
+    "": [
+      {
+        "response": [
+          {
+            "total_risk_exposure": "11.48774",
+            "total_available_balance": "15.245361",
+            "total_margin_balance": "20.989231",
+            "total_initial_margin": "5.74387",
+            "total_haircut": "5.74387000",
+            "total_position_im": "0",
+            "total_maintenance_margin": "2.871935",
+            "total_position_cost": "0",
+            "total_cash_balance": "20.989231",
+            "total_collateral_value": "15.24536100",
+            "total_session_unrealized_pnl": "0",
+            "instrument_name": "USD",
+            "total_session_realized_pnl": "0",
+            "position_balances": [
+              {
+                "quantity": "202",
+                "reserved_qty": "0",
+                "collateral_amount": "5.74386999",
+                "haircut": "0.5",
+                "collateral_eligible": true,
+                "market_value": "11.48773999",
+                "max_withdrawal_balance": "202",
+                "instrument_name": "CRO",
+                "hourly_interest_rate": "0"
+              },
+              {
+                "quantity": "9.50149101",
+                "reserved_qty": "0",
+                "collateral_amount": "9.50149101",
+                "haircut": "0",
+                "collateral_eligible": true,
+                "market_value": "9.50149101",
+                "max_withdrawal_balance": "9.50149101",
+                "instrument_name": "USD",
+                "hourly_interest_rate": "0"
+              }
+            ],
+            "credit_limits": [],
+            "total_isolated_cash_balance": "0",
+            "isolated_positions": [],
+            "total_effective_leverage": "0.547316",
+            "position_limit": "419.78462019",
+            "used_position_limit": "11.48774",
+            "total_borrow": "0",
+            "is_liquidating": false,
+            "has_risk": false,
+            "terminatable": true
+          }
+        ],
+        "exec_time": 0.5002002716064453,
+        "timestamp": 1792064848.6248357
+      }
+    ]
+  },
+  "get_public/get-tickers": {
+    "instrument_name=CRO_USD": [
+      {
+        "response": [
+          {
+            "i": "CRO_USD",
+            "h": "0.05953",
+            "l": "0.05549",
+            "a": "0.05682",
+            "v": "37142268",
+            "vv": "2128389.66",
+            "c": "-0.0330",
+            "b": "0.05681",
+            "k": "0.05682",
+            "oi": "0",
+            "t": 1792064848993
+          }
+        ],
+        "exec_time": 0.406383752822876,
+        "timestamp": 1792064849.1251729
+      },
+      {
+        "response": [
+          {
+            "i": "CRO_USD",
+            "h": "0.05953",
+            "l": "0.05549",
+            "a": "0.05682",
+            "v": "37142268",
+            "vv": "2128389.66",
+            "c": "-0.0330",
+            "b": "0.05681",
+            "k": "0.05682",
+            "oi": "0",
+            "t": 1792064848993
+          }
+        ],
+        "exec_time": 0.40793395042419434,
+        "timestamp": 1792064849.5333197
+      }
+    ]
+  },
+  "post_private/create-order": {
+    "params={'instrument_name': 'CRO_USD', 'side': 'BUY', 'type': 'LIMIT', 'client_oid': '940372ae7b7c4a43b506c728403cdd47', 'fee_instrument_name': 'USD', 'quantity': '20', 'price': '0.05568'}": [
+      {
+        "response": {
+          "client_oid": "940372ae7b7c4a43b506c728403cdd47",
+          "order_id": "4989988588780639908"
+        },
+        "exec_time": 0.41033339500427246,
+        "timestamp": 1792064849.9417691
+      }
+    ],
+    "params={'instrument_name': 'CRO_USD', 'side': 'BUY', 'type': 'LIMIT', 'client_oid': 'dc85cc0832254679a1569f1edb58dc13', 'fee_instrument_name': 'USD', 'quantity': '20', 'price': '0.05566'}": [
+      {
+        "response": {
+          "client_oid": "dc85cc0832254679a1569f1edb58dc13",
+          "order_id": "4989988588780639927"
+        },
+        "exec_time": 0.4065384864807129,
+        "timestamp": 1792064849.9456074
+      }
+    ],
+    "params={'instrument_name': 'CRO_USD', 'side': 'BUY', 'type': 'LIMIT', 'client_oid': 'f88a24b715034a288da957bc9f71f257', 'fee_instrument_name': 'USD', 'quantity': '20', 'price': '0.05567'}": [
+      {
+        "response": {
+          "client_oid": "f88a24b715034a288da957bc9f71f257",
+          "order_id": "4989988588780640004"
+        },
+        "exec_time": 0.4164416790008545,
+        "timestamp": 1792064849.9432778
+      }
+    ]
+  },
+  "post_private/get-order-detail": {
+    "params={'client_oid': 'dc85cc0832254679a1569f1edb58dc13'}": [
+      {
+        "response": {
+          "account_id": "a568bd0e-8060-3a00-8308-3fef726f5bd0",
+          "order_id": "4989988588780639927",
+          "client_oid": "dc85cc0832254679a1569f1edb58dc13",
+          "order_type": "LIMIT",
+          "time_in_force": "GOOD_TILL_CANCEL",
+          "side": "BUY",
+          "exec_inst": [],
+          "quantity": "20",
+          "limit_price": "0.05566",
+          "order_value": "1.1132",
+          "avg_price": "0",
+          "ref_price": "0",
+          "cumulative_quantity": "0",
+          "cumulative_value": "0",
+          "cumulative_fee": "0",
+          "status": "ACTIVE",
+          "update_user_id": "a5f8b80d-3a59-5d0a-b6e6-8450c8ce1c13",
+          "order_date": "2026-10-15",
+          "instrument_name": "CRO_USD",
+          "fee_instrument_name": "USD",
+          "reason": 0,
+          "create_time": 1792064850142,
+          "create_time_ns": "1792064850142609707",
+          "update_time": 1792064850142
+        },
+        "exec_time": 0.40380096435546875,
+        "timestamp": 1792064850.3623145
+      }
+    ],
+    "params={'client_oid': 'f88a24b715034a288da957bc9f71f257'}": [
+      {
+        "response": {
+          "account_id": "a568bd0e-8060-3a00-8308-3fef726f5bd0",
+          "order_id": "4989988588780640004",
+          "client_oid": "f88a24b715034a288da957bc9f71f257",
+          "order_type": "LIMIT",
+          "time_in_force": "GOOD_TILL_CANCEL",
+          "side": "BUY",
+          "exec_inst": [],
+          "quantity": "20",
+          "limit_price": "0.05567",
+          "order_value": "1.1134",
+          "avg_price": "0",
+          "ref_price": "0",
+          "cumulative_quantity": "0",
+          "cumulative_value": "0",
+          "cumulative_fee": "0",
+          "status": "ACTIVE",
+          "update_user_id": "a5f8b80d-3a59-5d0a-b6e6-8450c8ce1c13",
+          "order_date": "2026-10-15",
+          "instrument_name": "CRO_USD",
+          "fee_instrument_name": "USD",
+          "reason": 0,
+          "create_time": 1792064850214,
+          "create_time_ns": "1792064850214890962",
+          "update_time": 1792064850215
+        },
+        "exec_time": 0.4051177501678467,
+        "timestamp": 1792064850.3611796
+      }
+    ],
+    "params={'client_oid': '940372ae7b7c4a43b506c728403cdd47'}": [
+      {
+        "response": {
+          "account_id": "a568bd0e-8060-3a00-8308-3fef726f5bd0",
+          "order_id": "4989988588780639908",
+          "client_oid": "940372ae7b7c4a43b506c728403cdd47",
+          "order_type": "LIMIT",
+          "time_in_force": "GOOD_TILL_CANCEL",
+          "side": "BUY",
+          "exec_inst": [],
+          "quantity": "20",
+          "limit_price": "0.05568",
+          "order_value": "1.1136",
+          "avg_price": "0",
+          "ref_price": "0",
+          "cumulative_quantity": "0",
+          "cumulative_value": "0",
+          "cumulative_fee": "0",
+          "status": "ACTIVE",
+          "update_user_id": "a5f8b80d-3a59-5d0a-b6e6-8450c8ce1c13",
+          "order_date": "2026-10-15",
+          "instrument_name": "CRO_USD",
+          "fee_instrument_name": "USD",
+          "reason": 0,
+          "create_time": 1792064850127,
+          "create_time_ns": "1792064850127541543",
+          "update_time": 1792064850127
+        },
+        "exec_time": 0.40651702880859375,
+        "timestamp": 1792064850.3598888
+      }
+    ]
+  },
+  "post_private/get-open-orders": {
+    "params={'instrument_name': 'CRO_USD'}": [
+      {
+        "response": [
+          {
+            "account_id": "a568bd0e-8060-3a00-8308-3fef726f5bd0",
+            "order_id": "4989988588780639908",
+            "client_oid": "940372ae7b7c4a43b506c728403cdd47",
+            "order_type": "LIMIT",
+            "time_in_force": "GOOD_TILL_CANCEL",
+            "side": "BUY",
+            "exec_inst": [],
+            "quantity": "20",
+            "limit_price": "0.05568",
+            "order_value": "1.1136",
+            "avg_price": "0",
+            "ref_price": "0",
+            "cumulative_quantity": "0",
+            "cumulative_value": "0",
+            "cumulative_fee": "0",
+            "status": "ACTIVE",
+            "update_user_id": "a5f8b80d-3a59-5d0a-b6e6-8450c8ce1c13",
+            "order_date": "2026-10-15",
+            "instrument_name": "CRO_USD",
+            "fee_instrument_name": "USD",
+            "reason": 0,
+            "create_time": 1792064850127,
+            "create_time_ns": "1792064850127541543",
+            "update_time": 1792064850127
+          },
+          {
+            "account_id": "a568bd0e-8060-3a00-8308-3fef726f5bd0",
+            "order_id": "4989988588780639927",
+            "client_oid": "dc85cc0832254679a1569f1edb58dc13",
+            "order_type": "LIMIT",
+            "time_in_force": "GOOD_TILL_CANCEL",
+            "side": "BUY",
+            "exec_inst": [],
+            "quantity": "20",
+            "limit_price": "0.05566",
+            "order_value": "1.1132",
+            "avg_price": "0",
+            "ref_price": "0",
+            "cumulative_quantity": "0",
+            "cumulative_value": "0",
+            "cumulative_fee": "0",
+            "status": "ACTIVE",
+            "update_user_id": "a5f8b80d-3a59-5d0a-b6e6-8450c8ce1c13",
+            "order_date": "2026-10-15",
+            "instrument_name": "CRO_USD",
+            "fee_instrument_name": "USD",
+            "reason": 0,
+            "create_time": 1792064850142,
+            "create_time_ns": "1792064850142609707",
+            "update_time": 1792064850142
+          },
+          {
+            "account_id": "a568bd0e-8060-3a00-8308-3fef726f5bd0",
+            "order_id": "4989988588780640004",
+            "client_oid": "f88a24b715034a288da957bc9f71f257",
+            "order_type": "LIMIT",
+            "time_in_force": "GOOD_TILL_CANCEL",
+            "side": "BUY",
+            "exec_inst": [],
+            "quantity": "20",
+            "limit_price": "0.05567",
+            "order_value": "1.1134",
+            "avg_price": "0",
+            "ref_price": "0",
+            "cumulative_quantity": "0",
+            "cumulative_value": "0",
+            "cumulative_fee": "0",
+            "status": "ACTIVE",
+            "update_user_id": "a5f8b80d-3a59-5d0a-b6e6-8450c8ce1c13",
+            "order_date": "2026-10-15",
+            "instrument_name": "CRO_USD",
+            "fee_instrument_name": "USD",
+            "reason": 0,
+            "create_time": 1792064850214,
+            "create_time_ns": "1792064850214890962",
+            "update_time": 1792064850215
+          }
+        ],
+        "exec_time": 0.37903857231140137,
+        "timestamp": 1792064850.7666547
+      }
+    ]
+  },
+  "post_private/cancel-all-orders": {
+    "params={'instrument_name': 'CRO_USD'}": [
+      {
+        "response": {},
+        "exec_time": 0.43291163444519043,
+        "timestamp": 1792064851.1473188
+      }
+    ]
+  },
+  "__uuids__": [
+    "940372ae7b7c4a43b506c728403cdd47",
+    "f88a24b715034a288da957bc9f71f257",
+    "dc85cc0832254679a1569f1edb58dc13"
+  ]
+}
